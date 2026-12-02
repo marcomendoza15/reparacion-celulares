@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Reparación de celulares</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap">
+<style>
+:root{--bg:#f6f7f3;--card:#ffffff;--ink:#13211f;--muted:#55645f;--line:#d9ded7;--accent:#0f766e;--accent-ink:#ffffff;--hi:#f2c230;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101816;--card:#17221f;--ink:#eef2ee;--muted:#a3b3ad;--line:#2b3a36;--accent:#3cc4b4;--accent-ink:#06201c;--hi:#f2c230;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#101816;--card:#17221f;--ink:#eef2ee;--muted:#a3b3ad;--line:#2b3a36;--accent:#3cc4b4;--accent-ink:#06201c;--hi:#f2c230;color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:18px;line-height:1.5}
+main{max-width:640px;margin:0 auto;padding:28px 20px 48px}
+h1{font-size:clamp(2.2rem,9vw,3.4rem);line-height:1.02;font-weight:800;margin:0 0 14px;letter-spacing:-.02em}
+h2{font-size:1.5rem;font-weight:800;margin:44px 0 6px;letter-spacing:-.01em}
+.lead{color:var(--muted);margin:0 0 22px;max-width:34ch}
+.btn{display:block;text-align:center;text-decoration:none;font-weight:800;padding:16px 20px;border-radius:14px;background:var(--accent);color:var(--accent-ink);font-size:1.1rem}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--ink);margin-top:10px}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--hi);outline-offset:3px}
+.note{display:inline-block;background:var(--hi);color:#13211f;font-weight:600;padding:3px 10px;border-radius:6px;font-size:.95rem;margin-bottom:16px}
+.group{border-top:2px solid var(--ink);padding:16px 0 4px}
+.group p.t{margin:0 0 4px;font-weight:800;font-size:1.2rem}
+.group p.d{margin:0 0 10px;color:var(--muted);font-size:1rem}
+ul{list-style:none;margin:0 0 14px;padding:0}
+li{padding:9px 0;border-bottom:1px solid var(--line)}
+li span{display:block;color:var(--muted);font-size:.95rem}
+details{border-bottom:1px solid var(--line);padding:12px 0}
+summary{font-weight:600;cursor:pointer}
+details p{margin:8px 0 0;color:var(--muted)}
+.info{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-top:14px}
+.info b{display:block}
+footer{margin-top:40px;color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<main>
+  <span class="note">Cotización sin costo</span>
+  <h1>Tu celular arreglado, sin vueltas.</h1>
+  <p class="lead">Reparamos celulares. Atendemos con cita previa y te entregamos tu equipo al día siguiente.</p>
+  <a class="btn" href="https://wa.me/51912136666?text=Hola%2C%20quiero%20agendar%20una%20cita%20para%20reparar%20mi%20celular">Agendar cita por WhatsApp</a>
+
+  <h2>Qué reparamos</h2>
+  <div class="group">
+    <p class="t">Celulares</p>
+    <p class="d">iPhone, Samsung, Xiaomi, Motorola y otras marcas.</p>
+    <ul>
+      <li>Cambio de pantalla<span>Pantalla rota, sin imagen o con manchas</span></li>
+      <li>Cambio de batería<span>Se descarga rápido o se apaga sola</span></li>
+      <li>Puerto de carga<span>No carga o carga solo en cierta posición</span></li>
+      <li>Bocina y micrófono<span>No se escucha o no te escuchan</span></li>
+      <li>Cámara y vidrio de cámara</li>
+      <li>Daño por agua<span>Limpieza y revisión de la placa</span></li>
+    </ul>
+  </div>
+
+  <h2>Cómo trabajamos</h2>
+  <details><summary>¿Cuándo me entregan mi celular?</summary><p>Al día siguiente de que lo dejas en tu cita.</p></details>
+  <details><summary>¿Tiene garantía?</summary><p>Sí. Cada reparación incluye garantía por escrito en la pieza instalada.</p></details>
+  <details><summary>¿Y si no tiene arreglo?</summary><p>No pagas. Solo cobramos si la reparación se hace.</p></details>
+  <details><summary>¿Cómo agendo mi cita?</summary><p>Solo escríbenos por WhatsApp, cuéntanos la falla de tu celular y te confirmamos día y hora. Atendemos únicamente con cita previa.</p></details>
+
+  <h2>Dónde estamos</h2>
+  <div class="info"><b>Dirección</b>Te la enviamos por WhatsApp al confirmar tu cita</div>
+  <div class="info"><b>Horario</b>Solo con cita previa, a partir de la tarde</div>
+  <div class="info"><b>WhatsApp</b>+51 912 136 666</div>
+
+</main>
+</body>
+</html>
